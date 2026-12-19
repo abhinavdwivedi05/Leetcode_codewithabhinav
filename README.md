@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/abhinavdwivedi05/Leetcode_codewithabhinav/tree/master/0278-first-bad-version) |
+| [0441-arranging-coins](https://github.com/abhinavdwivedi05/Leetcode_codewithabhinav/tree/master/0441-arranging-coins) |
 | [3312-sorted-gcd-pair-queries](https://github.com/abhinavdwivedi05/Leetcode_codewithabhinav/tree/master/3312-sorted-gcd-pair-queries) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/abhinavdwivedi05/Leetcode_codewithabhinav/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Dynamic Programming
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/abhinavdwivedi05/Leetcode_codewithabhinav/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/abhinavdwivedi05/Leetcode_codewithabhinav/tree/master/0412-fizz-buzz) |
+| [0441-arranging-coins](https://github.com/abhinavdwivedi05/Leetcode_codewithabhinav/tree/master/0441-arranging-coins) |
 | [0836-rectangle-overlap](https://github.com/abhinavdwivedi05/Leetcode_codewithabhinav/tree/master/0836-rectangle-overlap) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/abhinavdwivedi05/Leetcode_codewithabhinav/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1510-stone-game-iv](https://github.com/abhinavdwivedi05/Leetcode_codewithabhinav/tree/master/1510-stone-game-iv) |
